@@ -1,0 +1,68 @@
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f4f6f8;
+    margin: 0;
+    padding: 0;
+}
+
+/* Header */
+h1, h2 {
+    color: #2c3e50;
+}
+
+h1 {
+    background-color: #1abc9c;
+    color: white;
+    padding: 15px;
+    margin: 0;
+}
+
+h2 {
+    padding: 10px;
+}
+
+/* Main content */
+body > * {
+    padding: 10px 20px;
+}
+
+/* Links */
+a {
+    text-decoration: none;
+    color: #2980b9;
+    font-weight: bold;
+}
+
+a:hover {
+    color: #1abc9c;
+}
+
+/* Lists */
+ul {
+    background-color: white;
+    padding: 15px 30px;
+    border-radius: 8px;
+    max-width: 600px;
+}
+
+li {
+    margin: 8px 0;
+}
+
+/* Question boxes */
+p {
+    background-color: white;
+    padding: 10px;
+    border-radius: 6px;
+    max-width: 800px;
+}
+
+/* CBQ section */
+h3 {
+    color: #16a085;
+}
+
+/* Footer text */
+hr {
+    margin: 20px 0;
+}
